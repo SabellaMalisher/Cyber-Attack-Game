@@ -1,0 +1,238 @@
+[gd_scene load_steps=13 format=3 uid="uid://s0o5ne8dhlm7"]
+
+[ext_resource type="Texture2D" uid="uid://dtmo876xe2hpm" path="res://Assets/Menus/Card/CharCustCard.png" id="1_b0wkj"]
+[ext_resource type="Script" path="res://Scripts/item_shop.gd" id="1_yrxvl"]
+[ext_resource type="FontFile" uid="uid://dvlrxo8miodpu" path="res://Assets/fonts/PixelOperator8-Bold.ttf" id="2_grguu"]
+[ext_resource type="Texture2D" uid="uid://b4207duut6b75" path="res://Assets/Sprites/Deco/Coin.png" id="3_w4588"]
+[ext_resource type="Texture2D" uid="uid://b44p4a5xvilf1" path="res://Assets/Characters/Dino/Dino.png" id="4_uvftt"]
+[ext_resource type="Texture2D" uid="uid://rdb1yo3k3cit" path="res://Assets/Characters/Archer/Archer.png" id="5_cteop"]
+[ext_resource type="Texture2D" uid="uid://p0p26cq28lfs" path="res://Assets/Characters/Boar-Man/Boar-Man.png" id="6_140cp"]
+[ext_resource type="Texture2D" uid="uid://b7ewo6yo1xb4q" path="res://Assets/Menus/Buttons/Back.png" id="7_q12tm"]
+[ext_resource type="Texture2D" uid="uid://cp8d3uvb3ielr" path="res://Assets/Menus/Buttons/BackPressed.png" id="8_vh0se"]
+[ext_resource type="Texture2D" uid="uid://3n5aa1xh88vp" path="res://Assets/Menus/Buttons/BackHover.png" id="9_1tvsk"]
+[ext_resource type="Texture2D" uid="uid://ma8r2frixn17" path="res://Scenes/sabella/images/New Piskel (1).png" id="11_qntp1"]
+[ext_resource type="PackedScene" uid="uid://bluviblfhyg08" path="res://Scenes/AnimatedDecor/Torch.tscn" id="12_op46a"]
+
+[node name="ItemShop" type="Node2D"]
+position = Vector2(1, -1)
+script = ExtResource("1_yrxvl")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(328, 182)
+scale = Vector2(0.562419, 0.478455)
+texture = ExtResource("1_b0wkj")
+
+[node name="ShopTitle" type="Label" parent="."]
+offset_left = 186.0
+offset_top = 60.0
+offset_right = 450.0
+offset_bottom = 108.0
+theme_override_colors/font_color = Color(0.0126172, 0.0126172, 0.0126172, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_grguu")
+theme_override_font_sizes/font_size = 32
+text = "Cosmetics"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SkinSectionTitle" type="Label" parent="."]
+visible = false
+offset_left = 210.0
+offset_top = 112.0
+offset_right = 426.0
+offset_bottom = 161.0
+theme_override_colors/font_color = Color(0.0126172, 0.0126172, 0.0126172, 1)
+theme_override_fonts/font = ExtResource("2_grguu")
+theme_override_font_sizes/font_size = 16
+text = "Available Skins
+"
+
+[node name="PlayerCoinCountLabel" type="Label" parent="."]
+offset_left = 105.0
+offset_top = 72.0
+offset_right = 152.0
+offset_bottom = 91.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_grguu")
+theme_override_font_sizes/font_size = 16
+text = "0"
+
+[node name="SkinContainer" type="GridContainer" parent="."]
+offset_left = 102.0
+offset_top = 73.0
+offset_right = 541.0
+offset_bottom = 240.0
+columns = 3
+
+[node name="Skin1" type="Node" parent="SkinContainer"]
+
+[node name="Skin1Button" type="Button" parent="SkinContainer/Skin1"]
+offset_left = 146.0
+offset_top = 261.0
+offset_right = 202.0
+offset_bottom = 285.0
+theme_override_fonts/font = ExtResource("2_grguu")
+theme_override_font_sizes/font_size = 16
+text = "100
+"
+
+[node name="DinoSkin" type="Sprite2D" parent="SkinContainer/Skin1"]
+position = Vector2(169.5, 190.188)
+scale = Vector2(4.1875, 4.19886)
+texture = ExtResource("4_uvftt")
+
+[node name="Label" type="Label" parent="SkinContainer/Skin1"]
+offset_left = 138.0
+offset_top = 115.0
+offset_right = 232.0
+offset_bottom = 131.0
+theme_override_colors/font_color = Color(0.0126172, 0.0126172, 0.0126172, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_grguu")
+theme_override_font_sizes/font_size = 16
+text = "Dino"
+
+[node name="Skin2" type="Node" parent="SkinContainer"]
+
+[node name="Skin2Button" type="Button" parent="SkinContainer/Skin2"]
+anchors_preset = -1
+anchor_left = 0.066
+anchor_top = 0.205
+anchor_right = 0.066
+anchor_bottom = 0.205
+offset_left = 260.76
+offset_top = 187.2
+offset_right = 316.76
+offset_bottom = 211.2
+theme_override_fonts/font = ExtResource("2_grguu")
+theme_override_font_sizes/font_size = 16
+text = "100
+"
+
+[node name="ArcherSkin" type="Sprite2D" parent="SkinContainer/Skin2"]
+position = Vector2(326, 198)
+scale = Vector2(4.2, 3.82823)
+texture = ExtResource("5_cteop")
+
+[node name="Label" type="Label" parent="SkinContainer/Skin2"]
+offset_left = 278.0
+offset_top = 116.0
+offset_right = 374.0
+offset_bottom = 132.0
+theme_override_colors/font_color = Color(0.0126172, 0.0126172, 0.0126172, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_grguu")
+theme_override_font_sizes/font_size = 16
+text = "Archer"
+
+[node name="Skin3" type="Node" parent="SkinContainer"]
+
+[node name="Skin3Button" type="Button" parent="SkinContainer/Skin3"]
+anchors_preset = -1
+anchor_right = 0.012
+anchor_bottom = 0.035
+offset_left = 458.0
+offset_top = 261.0
+offset_right = 506.32
+offset_bottom = 272.4
+theme_override_fonts/font = ExtResource("2_grguu")
+theme_override_font_sizes/font_size = 16
+text = "100"
+
+[node name="Boar-ManSkin" type="Sprite2D" parent="SkinContainer/Skin3"]
+position = Vector2(477, 196)
+scale = Vector2(4.5, 4.11364)
+texture = ExtResource("6_140cp")
+
+[node name="Label" type="Label" parent="SkinContainer/Skin3"]
+offset_left = 415.0
+offset_top = 115.0
+offset_right = 541.0
+offset_bottom = 138.0
+theme_override_colors/font_color = Color(0.0126172, 0.0126172, 0.0126172, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_grguu")
+theme_override_font_sizes/font_size = 16
+text = "Boar-Man"
+
+[node name="BackButton" type="Node" parent="."]
+
+[node name="BackButton" type="TextureButton" parent="BackButton"]
+custom_minimum_size = Vector2(30, 30)
+offset_left = 31.0
+offset_top = 17.0
+offset_right = 64.0
+offset_bottom = 47.0
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("7_q12tm")
+texture_pressed = ExtResource("8_vh0se")
+texture_hover = ExtResource("9_1tvsk")
+
+[node name="CoinIcons" type="Node" parent="."]
+
+[node name="CoinIcon3" type="TextureRect" parent="CoinIcons"]
+z_index = 1
+offset_left = 279.0
+offset_top = 261.0
+offset_right = 299.0
+offset_bottom = 284.0
+mouse_filter = 2
+texture = ExtResource("3_w4588")
+
+[node name="CoinIcon4" type="TextureRect" parent="CoinIcons"]
+z_index = 1
+offset_left = 434.0
+offset_top = 261.0
+offset_right = 454.0
+offset_bottom = 284.0
+mouse_filter = 2
+texture = ExtResource("3_w4588")
+
+[node name="CoinCountIcon" type="TextureRect" parent="CoinIcons"]
+offset_left = 79.0
+offset_top = 64.0
+offset_right = 103.0
+offset_bottom = 91.0
+texture = ExtResource("3_w4588")
+
+[node name="CoinIcon5" type="TextureRect" parent="CoinIcons"]
+z_index = 1
+offset_left = 123.0
+offset_top = 262.0
+offset_right = 143.0
+offset_bottom = 285.0
+mouse_filter = 2
+texture = ExtResource("3_w4588")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(168, 171)
+scale = Vector2(9.3125, 7.41667)
+texture = ExtResource("11_qntp1")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(324, 171)
+scale = Vector2(9.3125, 7.33333)
+texture = ExtResource("11_qntp1")
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+position = Vector2(477, 171)
+scale = Vector2(9.3125, 7.375)
+texture = ExtResource("11_qntp1")
+
+[node name="Torch" parent="." instance=ExtResource("12_op46a")]
+position = Vector2(48, 162)
+scale = Vector2(2.3, 2.3)
+
+[node name="Torch2" parent="." instance=ExtResource("12_op46a")]
+position = Vector2(607, 161)
+scale = Vector2(2.3, 2.3)
+
+[connection signal="pressed" from="SkinContainer/Skin1/Skin1Button" to="." method="_on_skin_1_button_pressed"]
+[connection signal="pressed" from="SkinContainer/Skin2/Skin2Button" to="." method="_on_skin_2_button_pressed"]
+[connection signal="pressed" from="SkinContainer/Skin3/Skin3Button" to="." method="_on_skin_3_button_pressed"]
+[connection signal="pressed" from="BackButton/BackButton" to="." method="_on_back_button_pressed"]
